@@ -1,0 +1,1210 @@
+{
+  "sizes": {
+    "A4": [
+      {
+        "name": "01_A4_Front_Cover",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          220.6,
+          307.0,
+          5.2
+        ],
+        "volume_cm3": 173.79,
+        "est_pla_g": 118.5,
+        "mesh_watertight": true,
+        "facets": 3620
+      },
+      {
+        "name": "02_A4_Back_Cover_Minimal",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          220.6,
+          307.0,
+          5.2
+        ],
+        "volume_cm3": 173.26,
+        "est_pla_g": 118.2,
+        "mesh_watertight": true,
+        "facets": 4416
+      },
+      {
+        "name": "03_A4_Back_Cover_AccessoryRail",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": -0.0,
+        "dims_mm": [
+          220.6,
+          307.0,
+          5.2
+        ],
+        "volume_cm3": 201.95,
+        "est_pla_g": 137.7,
+        "mesh_watertight": true,
+        "facets": 3996
+      },
+      {
+        "name": "04_A4_Spine_1Slot_80p",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          15.2,
+          307.0,
+          5.2
+        ],
+        "volume_cm3": 8.73,
+        "est_pla_g": 6.0,
+        "mesh_watertight": true,
+        "facets": 7828
+      },
+      {
+        "name": "05_A4_Spine_2Slot_160p",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          21.2,
+          307.0,
+          5.2
+        ],
+        "volume_cm3": 13.07,
+        "est_pla_g": 8.9,
+        "mesh_watertight": true,
+        "facets": 8352
+      },
+      {
+        "name": "06_A4_Spine_3Slot_240p",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          27.2,
+          307.0,
+          5.2
+        ],
+        "volume_cm3": 17.4,
+        "est_pla_g": 11.9,
+        "mesh_watertight": true,
+        "facets": 8876
+      },
+      {
+        "name": "07_A4_Spine_4Slot_320p_Archive",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          33.2,
+          307.0,
+          5.2
+        ],
+        "volume_cm3": 21.74,
+        "est_pla_g": 14.8,
+        "mesh_watertight": true,
+        "facets": 9400
+      },
+      {
+        "name": "08_A4_Spine_6Slot_480p_Archive",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          45.2,
+          307.0,
+          5.2
+        ],
+        "volume_cm3": 30.41,
+        "est_pla_g": 20.7,
+        "mesh_watertight": true,
+        "facets": 10448
+      },
+      {
+        "name": "09_A4_Spine_Linker_Bar",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          14.2,
+          306.6,
+          5.2
+        ],
+        "volume_cm3": 7.87,
+        "est_pla_g": 5.4,
+        "mesh_watertight": true,
+        "facets": 5724
+      },
+      {
+        "name": "16_A4_Living_Hinge_Stencil",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          200.0,
+          289.0,
+          0.8
+        ],
+        "volume_cm3": 39.15,
+        "est_pla_g": 26.7,
+        "mesh_watertight": true,
+        "facets": 3792
+      }
+    ],
+    "A5": [
+      {
+        "name": "01_A5_Front_Cover",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          157.6,
+          218.0,
+          5.2
+        ],
+        "volume_cm3": 87.63,
+        "est_pla_g": 59.8,
+        "mesh_watertight": true,
+        "facets": 2804
+      },
+      {
+        "name": "02_A5_Back_Cover_Minimal",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          157.6,
+          218.0,
+          5.2
+        ],
+        "volume_cm3": 87.28,
+        "est_pla_g": 59.5,
+        "mesh_watertight": true,
+        "facets": 3600
+      },
+      {
+        "name": "03_A5_Back_Cover_AccessoryRail",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": -0.0,
+        "dims_mm": [
+          157.6,
+          218.0,
+          5.2
+        ],
+        "volume_cm3": 102.03,
+        "est_pla_g": 69.6,
+        "mesh_watertight": true,
+        "facets": 2668
+      },
+      {
+        "name": "04_A5_Spine_1Slot_80p",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          15.2,
+          218.0,
+          5.2
+        ],
+        "volume_cm3": 6.29,
+        "est_pla_g": 4.3,
+        "mesh_watertight": true,
+        "facets": 6196
+      },
+      {
+        "name": "05_A5_Spine_2Slot_160p",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          21.2,
+          218.0,
+          5.2
+        ],
+        "volume_cm3": 9.35,
+        "est_pla_g": 6.4,
+        "mesh_watertight": true,
+        "facets": 6720
+      },
+      {
+        "name": "06_A5_Spine_3Slot_240p",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          27.2,
+          218.0,
+          5.2
+        ],
+        "volume_cm3": 12.4,
+        "est_pla_g": 8.5,
+        "mesh_watertight": true,
+        "facets": 7244
+      },
+      {
+        "name": "07_A5_Spine_4Slot_320p_Archive",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          33.2,
+          218.0,
+          5.2
+        ],
+        "volume_cm3": 15.46,
+        "est_pla_g": 10.5,
+        "mesh_watertight": true,
+        "facets": 7768
+      },
+      {
+        "name": "08_A5_Spine_6Slot_480p_Archive",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          45.2,
+          218.0,
+          5.2
+        ],
+        "volume_cm3": 21.57,
+        "est_pla_g": 14.7,
+        "mesh_watertight": true,
+        "facets": 8816
+      },
+      {
+        "name": "09_A5_Spine_Linker_Bar",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          14.2,
+          217.6,
+          5.2
+        ],
+        "volume_cm3": 5.48,
+        "est_pla_g": 3.7,
+        "mesh_watertight": true,
+        "facets": 4092
+      },
+      {
+        "name": "16_A5_Living_Hinge_Stencil",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          138.0,
+          202.0,
+          0.8
+        ],
+        "volume_cm3": 18.96,
+        "est_pla_g": 12.9,
+        "mesh_watertight": true,
+        "facets": 2704
+      }
+    ],
+    "A6": [
+      {
+        "name": "01_A6_Front_Cover",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          114.6,
+          156.0,
+          5.2
+        ],
+        "volume_cm3": 45.21,
+        "est_pla_g": 30.8,
+        "mesh_watertight": true,
+        "facets": 2396
+      },
+      {
+        "name": "02_A6_Back_Cover_Minimal",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          114.6,
+          156.0,
+          5.2
+        ],
+        "volume_cm3": 44.99,
+        "est_pla_g": 30.7,
+        "mesh_watertight": true,
+        "facets": 3192
+      },
+      {
+        "name": "03_A6_Back_Cover_AccessoryRail",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": -0.0,
+        "dims_mm": [
+          114.6,
+          156.0,
+          5.2
+        ],
+        "volume_cm3": 51.57,
+        "est_pla_g": 35.2,
+        "mesh_watertight": true,
+        "facets": 2132
+      },
+      {
+        "name": "04_A6_Spine_1Slot_80p",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          15.2,
+          156.0,
+          5.2
+        ],
+        "volume_cm3": 4.54,
+        "est_pla_g": 3.1,
+        "mesh_watertight": true,
+        "facets": 5380
+      },
+      {
+        "name": "05_A6_Spine_2Slot_160p",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          21.2,
+          156.0,
+          5.2
+        ],
+        "volume_cm3": 6.71,
+        "est_pla_g": 4.6,
+        "mesh_watertight": true,
+        "facets": 5904
+      },
+      {
+        "name": "06_A6_Spine_3Slot_240p",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          27.2,
+          156.0,
+          5.2
+        ],
+        "volume_cm3": 8.87,
+        "est_pla_g": 6.1,
+        "mesh_watertight": true,
+        "facets": 6428
+      },
+      {
+        "name": "07_A6_Spine_4Slot_320p_Archive",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          33.2,
+          156.0,
+          5.2
+        ],
+        "volume_cm3": 11.03,
+        "est_pla_g": 7.5,
+        "mesh_watertight": true,
+        "facets": 6952
+      },
+      {
+        "name": "08_A6_Spine_6Slot_480p_Archive",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          45.2,
+          156.0,
+          5.2
+        ],
+        "volume_cm3": 15.36,
+        "est_pla_g": 10.5,
+        "mesh_watertight": true,
+        "facets": 8000
+      },
+      {
+        "name": "09_A6_Spine_Linker_Bar",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          14.2,
+          155.6,
+          5.2
+        ],
+        "volume_cm3": 3.86,
+        "est_pla_g": 2.6,
+        "mesh_watertight": true,
+        "facets": 3276
+      },
+      {
+        "name": "16_A6_Living_Hinge_Stencil",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          95.0,
+          140.0,
+          0.8
+        ],
+        "volume_cm3": 9.07,
+        "est_pla_g": 6.2,
+        "mesh_watertight": true,
+        "facets": 1980
+      }
+    ]
+  },
+  "split_256": {
+    "A4": [
+      {
+        "name": "01_A4_Front_Cover_BottomHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          220.6,
+          171.23,
+          5.2
+        ],
+        "volume_cm3": 93.81,
+        "est_pla_g": 64.0,
+        "mesh_watertight": true,
+        "facets": 2124
+      },
+      {
+        "name": "01_A4_Front_Cover_TopHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          220.6,
+          143.17,
+          5.2
+        ],
+        "volume_cm3": 79.88,
+        "est_pla_g": 54.5,
+        "mesh_watertight": true,
+        "facets": 1668
+      },
+      {
+        "name": "02_A4_Back_Cover_Minimal_BottomHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": -0.0,
+        "dims_mm": [
+          220.6,
+          171.23,
+          5.2
+        ],
+        "volume_cm3": 93.53,
+        "est_pla_g": 63.8,
+        "mesh_watertight": true,
+        "facets": 2498
+      },
+      {
+        "name": "02_A4_Back_Cover_Minimal_TopHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": -0.0,
+        "dims_mm": [
+          220.6,
+          143.17,
+          5.2
+        ],
+        "volume_cm3": 79.64,
+        "est_pla_g": 54.3,
+        "mesh_watertight": true,
+        "facets": 2090
+      },
+      {
+        "name": "03_A4_Back_Cover_AccessoryRail_BottomHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": -0.0,
+        "dims_mm": [
+          220.6,
+          171.23,
+          5.2
+        ],
+        "volume_cm3": 109.28,
+        "est_pla_g": 74.5,
+        "mesh_watertight": true,
+        "facets": 2324
+      },
+      {
+        "name": "03_A4_Back_Cover_AccessoryRail_TopHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": -0.0,
+        "dims_mm": [
+          220.6,
+          143.17,
+          5.2
+        ],
+        "volume_cm3": 92.56,
+        "est_pla_g": 63.1,
+        "mesh_watertight": true,
+        "facets": 1868
+      },
+      {
+        "name": "05_A4_Spine_2Slot_160p_BottomHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          21.2,
+          168.73,
+          5.2
+        ],
+        "volume_cm3": 6.83,
+        "est_pla_g": 4.7,
+        "mesh_watertight": true,
+        "facets": 4222
+      },
+      {
+        "name": "05_A4_Spine_2Slot_160p_TopHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          21.2,
+          143.17,
+          5.2
+        ],
+        "volume_cm3": 6.23,
+        "est_pla_g": 4.2,
+        "mesh_watertight": true,
+        "facets": 4222
+      },
+      {
+        "name": "06_A4_Spine_3Slot_240p_BottomHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          27.2,
+          169.23,
+          5.2
+        ],
+        "volume_cm3": 9.18,
+        "est_pla_g": 6.3,
+        "mesh_watertight": true,
+        "facets": 4516
+      },
+      {
+        "name": "06_A4_Spine_3Slot_240p_TopHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          27.2,
+          143.17,
+          5.2
+        ],
+        "volume_cm3": 8.21,
+        "est_pla_g": 5.6,
+        "mesh_watertight": true,
+        "facets": 4516
+      },
+      {
+        "name": "07_A4_Spine_4Slot_320p_BottomHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          33.2,
+          168.73,
+          5.2
+        ],
+        "volume_cm3": 11.53,
+        "est_pla_g": 7.9,
+        "mesh_watertight": true,
+        "facets": 4810
+      },
+      {
+        "name": "07_A4_Spine_4Slot_320p_TopHalf",
+        "status": "PASS",
+        "valid": true,
+        "solids": 1,
+        "closed": true,
+        "z_min": 0.0,
+        "dims_mm": [
+          33.2,
+          143.17,
+          5.2
+        ],
+        "volume_cm3": 10.2,
+        "est_pla_g": 7.0,
+        "mesh_watertight": true,
+        "facets": 4794
+      }
+    ]
+  },
+  "universal": [
+    {
+      "name": "10_Bowtie_Rail_Key_Short_36mm",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        8.86,
+        2.9,
+        36.0
+      ],
+      "volume_cm3": 0.64,
+      "est_pla_g": 0.4,
+      "mesh_watertight": true,
+      "facets": 104
+    },
+    {
+      "name": "11_Bowtie_Rail_Key_Long_76mm",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        8.86,
+        2.9,
+        76.0
+      ],
+      "volume_cm3": 1.35,
+      "est_pla_g": 0.9,
+      "mesh_watertight": true,
+      "facets": 104
+    },
+    {
+      "name": "12_External_Pencil_Case_Body",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": -0.0,
+      "dims_mm": [
+        44.0,
+        152.0,
+        19.5
+      ],
+      "volume_cm3": 34.19,
+      "est_pla_g": 23.3,
+      "mesh_watertight": true,
+      "facets": 356
+    },
+    {
+      "name": "13_External_Pencil_Case_Lid",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        42.14,
+        147.8,
+        3.57
+      ],
+      "volume_cm3": 17.4,
+      "est_pla_g": 11.9,
+      "mesh_watertight": true,
+      "facets": 220
+    },
+    {
+      "name": "14_Custom_BIC_Pen_Barrel",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        9.56,
+        8.66,
+        124.0
+      ],
+      "volume_cm3": 6.19,
+      "est_pla_g": 4.2,
+      "mesh_watertight": true,
+      "facets": 2828
+    },
+    {
+      "name": "15_Custom_BIC_Pen_Cap",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        13.12,
+        9.27,
+        34.0
+      ],
+      "volume_cm3": 1.33,
+      "est_pla_g": 0.9,
+      "mesh_watertight": true,
+      "facets": 1186
+    },
+    {
+      "name": "17_Sticky_Note_Dock_76x76mm",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": -0.0,
+      "dims_mm": [
+        106.1,
+        83.3,
+        12.2
+      ],
+      "volume_cm3": 34.81,
+      "est_pla_g": 23.7,
+      "mesh_watertight": true,
+      "facets": 436
+    },
+    {
+      "name": "18_Card_and_Receipt_Pocket_CR80",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        93.7,
+        10.4,
+        58.6
+      ],
+      "volume_cm3": 28.52,
+      "est_pla_g": 19.4,
+      "mesh_watertight": true,
+      "facets": 84
+    },
+    {
+      "name": "19_Clip_On_Bookmark_Ruler_120mm",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        26.0,
+        145.0,
+        1.2
+      ],
+      "volume_cm3": 3.98,
+      "est_pla_g": 2.7,
+      "mesh_watertight": true,
+      "facets": 1144
+    },
+    {
+      "name": "20_Single_Pen_Clip_Rail_Dual",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        29.0,
+        13.86,
+        56.0
+      ],
+      "volume_cm3": 9.86,
+      "est_pla_g": 6.7,
+      "mesh_watertight": true,
+      "facets": 732
+    },
+    {
+      "name": "21_Paper_Folding_Bone_Tool",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        132.0,
+        26.0,
+        6.0
+      ],
+      "volume_cm3": 16.49,
+      "est_pla_g": 11.2,
+      "mesh_watertight": true,
+      "facets": 306
+    },
+    {
+      "name": "22a_Archive_Closure_Clip_Small_14mm",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        19.8,
+        26.8,
+        38.0
+      ],
+      "volume_cm3": 6.46,
+      "est_pla_g": 4.4,
+      "mesh_watertight": true,
+      "facets": 60
+    },
+    {
+      "name": "22b_Archive_Closure_Clip_Medium_24mm",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        29.8,
+        26.8,
+        38.0
+      ],
+      "volume_cm3": 7.27,
+      "est_pla_g": 5.0,
+      "mesh_watertight": true,
+      "facets": 60
+    },
+    {
+      "name": "22c_Archive_Closure_Clip_Large_36mm",
+      "status": "PASS",
+      "valid": true,
+      "solids": 1,
+      "closed": true,
+      "z_min": 0.0,
+      "dims_mm": [
+        41.8,
+        26.8,
+        38.0
+      ],
+      "volume_cm3": 8.24,
+      "est_pla_g": 5.6,
+      "mesh_watertight": true,
+      "facets": 60
+    }
+  ],
+  "kinematics": {
+    "A4_spine1_minimal": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    "A4_spine1_accessory": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    "A4_spine2_minimal": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    "A4_spine2_accessory": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    "A5_spine1_minimal": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    "A5_spine1_accessory": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    "A5_spine2_minimal": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    "A5_spine2_accessory": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    "A6_spine1_minimal": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    "A6_spine1_accessory": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    "A6_spine2_minimal": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    },
+    "A6_spine2_accessory": {
+      "open_180_flat": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "closed_book": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      },
+      "folded_360_front_behind": {
+        "front_spine_ov_mm3": 0.0,
+        "back_spine_ov_mm3": 0.0,
+        "front_back_ov_mm3": 0.0,
+        "status": "PASS"
+      }
+    }
+  }
+}

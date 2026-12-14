@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# FreeCAD & CAD backups
+*.FCBak
+*.FCStd1
+*.lck
+
+# Office & OS temp files
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
