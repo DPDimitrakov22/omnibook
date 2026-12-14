@@ -17,6 +17,7 @@
 [Paper Templates](#printable-paper-templates) ·
 [Assembly](#quick-assembly-guide) ·
 [Parts Catalog](#complete-parts-catalog) ·
+[Showcase Deck](OmniBook_Showcase.pdf) ·
 [PDF Manual](OmniBook_Instructions_Manual.pdf)
 
 <br />
@@ -226,9 +227,11 @@ omnibook/
 ├── previews/                      # High-res shaded 3D verification sheets (4 PNGs)
 ├── scripts/
 │   ├── build_omnibook.py          # Master parametric FreeCAD 1.1 CAD generator (also supports US_HALF preset)
-│   ├── generate_manual_pdf.py     # PDF instruction manual generator
+│   ├── generate_manual_pdf.py     # 7-page illustrated assembly & printing manual PDF generator
 │   ├── generate_paper_templates.py # Zero-dependency parametric vector PDF paper template generator
-│   └── render_catalog.py          # Multi-angle STL visual preview renderer
+│   ├── generate_showcase_pdf.py   # 4-slide widescreen non-technical showcase brochure generator
+│   └── render_catalog.py          # Multi-angle Z-buffered STL visual preview renderer
+├── OmniBook_Showcase.pdf          # 4-slide visual overview brochure (easy to share!)
 ├── OmniBook_Instructions_Manual.pdf
 └── build_audit.json               # Automated B-Rep, watertight mesh & 36-state kinematic collision audit
 ```
