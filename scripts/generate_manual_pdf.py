@@ -2,8 +2,8 @@
 """
 OmniBook — Illustrated Assembly & Printing Instructions PDF Generator
 =====================================================================
-Generates a clean, 6-page A4 illustrated instruction manual PDF:
-    C:\\Users\\Dimitko\\Documents\\omninotebook\\OmniBook_Instructions_Manual.pdf
+Generates a clean, 7-page A4 illustrated instruction manual PDF:
+    OmniBook_Instructions_Manual.pdf
 
 Uses matplotlib PdfPages (100% vector text, vector diagrams, and embedded
 high-resolution 3D preview renders from previews/).
@@ -41,7 +41,7 @@ C_AMBER_LIGHT = "#FEF3C7"
 A4_W, A4_H = 8.27, 11.69  # Inches (DIN A4 portrait)
 
 
-def new_page(page_num, total_pages=6, section_title=""):
+def new_page(page_num, total_pages=7, section_title=""):
     fig = plt.figure(figsize=(A4_W, A4_H), dpi=200, facecolor=C_WHITE)
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, 100)
@@ -482,9 +482,117 @@ def build_page_6(pdf):
     draw_card(ax, 7.2, 13.0, 85.6, 8.8, facecolor="#0F172A", edgecolor="none", radius=0.8)
     ax.text(9.0, 17.4,
             '& "C:\\Program Files\\FreeCAD 1.1\\bin\\freecadcmd.exe" -c `\n'
-            '  "import sys; sys.path.insert(0, r\'C:\\Users\\Dimitko\\Documents\\omninotebook\\scripts\');\n'
+            '  "import sys; sys.path.insert(0, r\'$PWD\\scripts\');\n'
             '   import build_omnibook; build_omnibook.main([\'A4\',\'A5\',\'A6\',\'US_HALF\'])"',
             fontsize=6.5, family="monospace", color="#E2E8F0", va="center", linespacing=1.4)
+
+    pdf.savefig(fig)
+    plt.close(fig)
+
+
+# ---------------------------------------------------------------------------
+# PAGE 7: Printable Paper Templates & Foolproof Home Printing Guide
+# ---------------------------------------------------------------------------
+def build_page_7(pdf):
+    fig, ax = new_page(7, section_title="Printable Paper Templates & Home Printing Guide")
+
+    # 1. Template Pack Overview Table
+    ax.text(5.0, 130.5, "1. READY-TO-PRINT VECTOR PAPER TEMPLATES (Paper_Templates/)",
+            fontsize=9.6, fontweight="bold", color=C_NAVY)
+    ax.text(5.0, 127.6,
+            "All 21 PDFs are pure black-only (DeviceGray) vector files with safe 8–10 mm outer margins, 12–15 mm binding gutters, and center fold ticks.",
+            fontsize=7.0, color=C_SLATE)
+
+    draw_table(
+        ax, 5.0, 125.6,
+        [24, 21, 45],
+        ["Size Folder", "Paper to Load", "7 Layouts Included in Every Size Folder"],
+        [
+            ["A5_Print_on_A4/", "A4 (Landscape)", "01 Math Grid 5 mm  •  02 Lined 7 mm  •  03 Dot Grid 5 mm (all flip-proof)"],
+            ["A4_Print_on_A3/", "A3 (Landscape)", "04 Isometric 5 mm  •  05 Hybrid (Left Grid / Right Lined)  •  06 Cornell"],
+            ["A6_Print_2Up_on_A4/", "A4 (Portrait, cut 1×)", "07 Dark Underlay Guide Sheet (Zero-Ink: print once, slip behind blank paper)"],
+        ],
+        row_h=4.6, hdr_h=4.8, fontsize=6.9
+    )
+
+    # 2. The 3 Golden Print Settings + Inkjet vs Laser
+    ax.text(5.0, 102.8, "2. THE 3 GOLDEN PRINT SETTINGS (DO NOT SKIP!)",
+            fontsize=9.6, fontweight="bold", color=C_NAVY)
+    draw_card(ax, 5.0, 74.0, 90.0, 27.4, facecolor=C_AMBER_LIGHT, edgecolor=C_AMBER, lw=0.9)
+
+    golden = [
+        ("1. Scale = Actual Size (100%):",
+         "NEVER pick 'Fit to Page' or 'Shrink to Printable Area' (that shrinks a 5 mm math grid to ~4.7 mm). Check the tiny 'Scale 50mm' bar on templates 05–07 with a ruler!"),
+        ("2. Color = Black & White / Grayscale:",
+         "Select Grayscale / Black Ink Only in your print dialog so color printers never waste color ink and lines print razor-sharp."),
+        ("3. Orientation & Printer Type:",
+         "A5/A4 PDFs are Landscape; A6 2-Up is Portrait. Inkjet: Quality = Normal (not Draft/Photo), wait 30 sec before manual flip. Laser: Plain Paper (or Heavy for 100+ gsm)."),
+        ("4. Paper Weight & Folding:",
+         "Standard 80 gsm copy paper works great (90–100 gsm reduces bleed-through with gel/fountain pens). For A6, cut the dashed horizontal center line first, then fold along ticks."),
+    ]
+    gy = 99.6
+    for lbl, txt in golden:
+        ax.text(7.0, gy, lbl, fontsize=7.3, fontweight="bold", color=C_CORAL, va="top")
+        wrapped = textwrap.fill(txt, width=70)
+        ax.text(33.8, gy, wrapped, fontsize=6.9, color=C_SLATE, va="top", linespacing=1.32)
+        gy -= 6.5
+
+    # 3. Double-Sided Printing: Auto Duplex vs Single-Sided Manual Flip (2 Side-by-Side Cards)
+    ax.text(5.0, 70.0, "3. DOUBLE-SIDED PRINTING (AUTOMATIC OR SINGLE-SIDED PRINTERS)",
+            fontsize=9.6, fontweight="bold", color=C_NAVY)
+
+    # Left Card: Automatic Duplex
+    draw_card(ax, 5.0, 35.0, 43.5, 33.4, facecolor=C_BG_LIGHT, edgecolor=C_BORDER, lw=0.8)
+    draw_badge(ax, 7.0, 63.0, "AUTO DUPLEX", bg=C_NAVY, w=17.0, h=3.4, fontsize=7.2)
+    ax.text(25.2, 64.7, "Automatic 2-Sided", fontsize=8.0, fontweight="bold", color=C_NAVY, va="center")
+    ax.plot([7.0, 46.5], [61.2, 61.2], color=C_BORDER, lw=0.5)
+    duplex_txt = (
+        "Turn 'Print on Both Sides' ON, then pick:\n\n"
+        "• A5 on A4 (Landscape):\n"
+        "   -> Flip on SHORT Edge\n\n"
+        "• A4 on A3 (Landscape):\n"
+        "   -> Flip on SHORT Edge\n\n"
+        "• A6 2-Up on A4 (Portrait):\n"
+        "   -> Flip on LONG Edge\n\n"
+        "Tip: Always print 1 test sheet & fold it\n"
+        "before printing a full 15-sheet stack!"
+    )
+    ax.text(7.2, 59.5, duplex_txt, fontsize=7.0, color=C_SLATE, va="top", linespacing=1.35)
+
+    # Right Card: Single-Sided Manual Flip
+    draw_card(ax, 51.5, 35.0, 43.5, 33.4, facecolor=C_BG_LIGHT, edgecolor=C_BORDER, lw=0.8)
+    draw_badge(ax, 53.5, 63.0, "SINGLE-SIDED", bg=C_TEAL, w=17.5, h=3.4, fontsize=7.2)
+    ax.text(72.2, 64.7, "Manual Flip Test", fontsize=8.0, fontweight="bold", color=C_NAVY, va="center")
+    ax.plot([53.5, 93.0], [61.2, 61.2], color=C_BORDER, lw=0.5)
+    manual_txt = (
+        "Do this 30-second test with 1 sheet first:\n"
+        "1. Print 1 copy (Side 1). Draw a pencil 'TOP ^'\n"
+        "   arrow on the printed face.\n"
+        "2. Flip it left-to-right like turning a book\n"
+        "   page & reload into the paper tray:\n"
+        "   • Output tray Face-DOWN -> reload Face-UP.\n"
+        "   • Output tray Face-UP -> reload Face-DOWN.\n"
+        "3. Print Side 2 & hold to a light. If upside-\n"
+        "   down, rotate 180 deg next time!\n\n"
+        "Shortcut: Templates 01–04 are 100%\n"
+        "symmetrical — they work either way!"
+    )
+    ax.text(53.7, 59.5, manual_txt, fontsize=6.85, color=C_SLATE, va="top", linespacing=1.33)
+
+    # 4. Zero-Ink Underlay Card & Custom Generator
+    draw_card(ax, 5.0, 9.5, 90.0, 22.8, facecolor=C_TEAL_LIGHT, edgecolor=C_TEAL, lw=0.8)
+    draw_badge(ax, 7.0, 27.4, "ZERO-INK OPTION", bg=C_TEAL, w=20.0, h=3.3, fontsize=7.2)
+    ax.text(28.5, 29.0, "Underlay Guide Sheet (07_Underlay_Guide_Sheet_Dark.pdf) & Customizer",
+            fontsize=8.0, fontweight="bold", color=C_NAVY, va="center")
+    ax.text(7.2, 25.4,
+            "• Print JUST 1 SHEET of 07_Underlay_Guide_Sheet_Dark.pdf (single-sided at 100%), cut it in half along the center dashed line,\n"
+            "  and slip the dark 5 mm Grid or 7 mm Lined card behind blank 80 gsm copy paper — lines show clearly through with zero ink per page!\n"
+            "• Want custom grid spacing (e.g. 4 mm) or darker lines? Run the zero-dependency Python generator from the repo root:",
+            fontsize=6.9, color=C_SLATE, va="top", linespacing=1.38)
+    draw_card(ax, 7.2, 11.2, 85.6, 5.2, facecolor="#0F172A", edgecolor="none", radius=0.7)
+    ax.text(9.0, 13.8,
+            "python scripts/generate_paper_templates.py --grid 5.0 --lined 7.0 --darkness 0.76",
+            fontsize=7.2, family="monospace", color="#E2E8F0", va="center")
 
     pdf.savefig(fig)
     plt.close(fig)
@@ -495,7 +603,7 @@ def main():
         d = pdf.infodict()
         d["Title"] = "OmniBook — 3D-Printable Infinite Notebook Printing & Assembly Manual"
         d["Author"] = "OmniBook Parametric CAD System"
-        d["Subject"] = "3D Printing, Assembly & Modular Accessory Guide (A4, A5, A6)"
+        d["Subject"] = "3D Printing, Assembly, Modular Accessories & Printable Paper Guide (A4, A5, A6)"
 
         build_page_1(pdf)
         build_page_2(pdf)
@@ -503,9 +611,10 @@ def main():
         build_page_4(pdf)
         build_page_5(pdf)
         build_page_6(pdf)
+        build_page_7(pdf)
 
     size_kb = os.path.getsize(OUT_PDF) / 1024.0
-    print(f"PDF generated successfully: {OUT_PDF} ({size_kb:.1f} KB, 6 pages)")
+    print(f"PDF generated successfully: {OUT_PDF} ({size_kb:.1f} KB, 7 pages)")
 
 
 if __name__ == "__main__":

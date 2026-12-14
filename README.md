@@ -14,6 +14,7 @@
 [Starter Kit](#start-here-a5-starter-kit) ·
 [Visual Gallery](#visual-gallery) ·
 [Print Settings](#recommended-slicer-settings) ·
+[Paper Templates](#printable-paper-templates) ·
 [Assembly](#quick-assembly-guide) ·
 [Parts Catalog](#complete-parts-catalog) ·
 [PDF Manual](OmniBook_Instructions_Manual.pdf)
@@ -113,8 +114,41 @@ Every one of the 56 parts is pre-oriented on `Z = 0` with ≤ 45° overhangs —
 | :--- | :--- |
 | **Hinge Pins (×2)** | Straight `1.75 mm` PLA/PETG filament cut ~2 mm shorter than cover height (`305 mm` A4 · `216 mm` A5 · `154 mm` A6). |
 | **Binding Rubber Bands** | Household rubber bands (or `1.5–2.0 mm` elastic cord tied in a loop): **A6** `#32/#33` (`60–75 mm`) · **A5** `#62/#64` (`90–110 mm`) · **A4** `#82/#84` (`130–160 mm`). |
-| **Copy Paper** | Standard 80 gsm sheets folded in half (`10–20` sheets = `40–80` pages per spine slot). |
+| **Copy Paper** | Standard 80 gsm sheets folded in half (`10–20` sheets = `40–80` pages per spine slot) — use blank paper or print our ready-made **[Paper Templates](#printable-paper-templates)**. |
 | **Pen Refill *(Optional)*** | Pull the ink tube + brass tip straight out of any standard **BIC Cristal** or **BIC Cristal Fine** and press into `14_Custom_BIC_Pen_Barrel`. |
+
+---
+
+## Printable Paper Templates
+
+Don't want blank pages? [`Paper_Templates/`](Paper_Templates/) includes **21 ready-to-print, black-only (DeviceGray) vector PDFs** engineered specifically for folded OmniBook signatures — with safe outer margins (`8–10 mm`), center binding gutters (`12–15 mm`) clear of the rubber band, and fold tick marks.
+
+| Size Folder | Paper to Load | Included Layouts (7 PDFs per Size) |
+| :--- | :--- | :--- |
+| [`A5_Print_on_A4/`](Paper_Templates/A5_Print_on_A4/) | Ordinary **A4** (Landscape) | `01` **5 mm Math Grid** · `02` **7 mm Lined** · `03` **5 mm Dot Grid** · `04` **5 mm Isometric** |
+| [`A4_Print_on_A3/`](Paper_Templates/A4_Print_on_A3/) | **A3** (Landscape) | `05` **Hybrid** (Left Math Grid / Right Lined) · `06` **Cornell Notes** |
+| [`A6_Print_2Up_on_A4/`](Paper_Templates/A6_Print_2Up_on_A4/) | Ordinary **A4** (Portrait, cut once in half) | `07` **Dark Underlay Guide Sheet** *(Zero-ink option — print once, slip behind blank 80 gsm paper)* |
+
+### Step-by-Step Home Printing Settings (Works on Any Printer)
+
+1. **Set Scale to `Actual Size` (`100%`)** — **Never** use *Fit to Page* or *Shrink to Printable Area* (that shrinks a `5 mm` math grid). Measure the tiny `Scale 50mm` bar in the bottom margin of templates `05`–`07` to confirm.
+2. **Set Color to `Grayscale / Black Ink Only`** — Uses only black ink/toner for razor-sharp lines.
+3. **Inkjet vs. Laser:**
+   - **Inkjet:** Choose **Quality = `Normal / Standard`** (not `Draft` and not `Photo/Best`). If flipping manually, wait **30 seconds** before feeding Side 2 so ink doesn't smudge.
+   - **Laser:** Choose **Plain Paper** (or **Heavy/Thick** if printing on `100–120 gsm` paper).
+4. **Double-Sided Printing:**
+   - **Automatic Duplex Printer:** Turn **Print on Both Sides** ON → pick **`Flip on Short Edge`** for **A5/A4** (Landscape), or **`Flip on Long Edge`** for **A6 2-Up** (Portrait).
+   - **Single-Sided Printer (Manual Flip):** Print **1 test sheet** first, pencil a tiny `TOP ↑` arrow on the printed side, flip it left-to-right like turning a book page, and put it back in the tray (**printed-side UP** if your printer outputs face-down, or **printed-side DOWN** if it outputs face-up). Print Side 2 on that test sheet and hold it up to a light — if the back is upside-down, rotate 180° next time. *(Bonus: Templates `01`–`04` are 100% symmetrical, so they work even if flipped upside-down!)*
+5. **Fold & Load:** For A6, cut once along the dashed horizontal line first. Then stack 10–15 sheets, align the center fold ticks, crease with `21_Paper_Folding_Bone_Tool`, and slide under a spine rubber band.
+
+> [!TIP]
+> **Zero-Ink Trick:** Print **1 copy** of `07_Underlay_Guide_Sheet_Dark.pdf` (single-sided at `100%`), cut it down the center dashed line, and slip the dark Grid or Lined card behind blank 80 gsm paper while writing. Full walkthrough & troubleshooting: **[Paper_Templates/PRINTING_GUIDE.md](Paper_Templates/PRINTING_GUIDE.md)**.
+
+To customize grid spacing (`--grid`), line height (`--lined`), or line darkness (`--darkness`), run the zero-dependency generator:
+
+```powershell
+python scripts/generate_paper_templates.py --grid 5.0 --lined 7.0 --darkness 0.76
+```
 
 ---
 
@@ -188,10 +222,12 @@ omnibook/
 │   └── stl/ & step/               # Covers (114.6 × 156 mm, fits Prusa MINI / Bambu A1 Mini), spines 1–6, linker, stencil
 ├── Universal_Accessories/         # 14 cross-compatible accessories (fit A4, A5 & A6)
 │   └── stl/ & step/               # Pencil Case + Lid, Custom BIC Pen + Cap, Rail Keys, Sticky Notes, Cards, Clips, Bone Folder
+├── Paper_Templates/               # 21 black-only vector PDF templates (A4 on A3, A5 on A4, A6 2-up on A4) + PRINTING_GUIDE.md
 ├── previews/                      # High-res shaded 3D verification sheets (4 PNGs)
 ├── scripts/
 │   ├── build_omnibook.py          # Master parametric FreeCAD 1.1 CAD generator (also supports US_HALF preset)
 │   ├── generate_manual_pdf.py     # PDF instruction manual generator
+│   ├── generate_paper_templates.py # Zero-dependency parametric vector PDF paper template generator
 │   └── render_catalog.py          # Multi-angle STL visual preview renderer
 ├── OmniBook_Instructions_Manual.pdf
 └── build_audit.json               # Automated B-Rep, watertight mesh & 36-state kinematic collision audit
